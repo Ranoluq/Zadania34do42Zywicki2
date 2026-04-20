@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zywicki Z38_JS_e1</title>
+    <style>
+        #demo_zywicki {
+            color: red;
+            font-size: 40px; 
+        }
+    </style>
+</head>
+<body>
+    <div>Eryk Zywicki</div><br>
+    <div>Pojęcie rozdzielczość ekranu/monitora oznacza liczbę pikseli w poziomie i w pionie, jaką może wyświetlić ekran monitora.</div><br>
+    <div>Pojęcie szerokość/wysokość ekranu przeglądarki w pikselach oznacza rzeczywisty rozmiar obszaru roboczego okna przeglądarki.</div><br>
+    
+    <p id="demo_zywicki"></p>
+    
+    <script>
+        var w = window.innerWidth;
+        var h = window.innerHeight;
+        var x = document.getElementById("demo_zywicki");
+        x.innerHTML = "szerokość przeglądarki: " + w + ", wysokość: " + h + ".";
+        
+        document.write("<br><font color=silver size=6>Twoja rozdzielczość ekranu to: </font>");
+        document.write("<font color=silver size=6>"+screen.width+"</font>");
+        document.write("<font color=silver size=6> na </font>");
+        document.write("<font color=silver size=6>"+screen.height+"</font>");
+    </script>
+</body>
+</html>

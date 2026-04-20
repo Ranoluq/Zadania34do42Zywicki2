@@ -1,0 +1,25 @@
+<!DOCTYPE html> 
+<html lang="pl-PL"> 
+<head>
+    <meta charset="utf-8">
+    <title>Zywicki Z40_JS</title>
+</head>
+<body>
+<div style="color:red;font-size:50px;">
+    <script language="JavaScript">
+        var x = prompt("podaj argument x=", "");
+        var x_zyw = parseFloat(x);
+        document.write("wykonał Eryk Zywicki<br>");
+        document.write("czytany argument x=" + x_zyw.toFixed(2) + "<br>"); 
+
+        function f_zyw(x_zyw) {
+            if(x_zyw >= 1) { return 1; }
+            if(x_zyw >= -2 && x_zyw < 1) { return x_zyw * x_zyw; }
+            if(x_zyw < -2) { return 4; }
+        }
+
+        document.write("f(" + x_zyw.toFixed(2) + ")=" + f_zyw(x_zyw).toFixed(2) + "<br>");
+    </script>
+</div>
+</body>
+</html>

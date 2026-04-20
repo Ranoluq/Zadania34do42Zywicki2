@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zywicki Z38_e4</title>
+</head>
+<body>
+    <script>
+        // Sprawdzanie rozdzielczości i przekierowanie 
+        if (screen.width == 800 && screen.height == 600) {
+            window.location = "zywi_800.html";
+        } else if (screen.width == 1920 && screen.height == 1080) { 
+            // Zmień powyższe liczby na Twoją aktualną rozdzielczość, aby przetestować działanie! 
+            window.location = "zywi_1080.html"; 
+        } else {
+            window.location = "zywi_inna.html";
+        }
+    </script>
+</body>
+</html>

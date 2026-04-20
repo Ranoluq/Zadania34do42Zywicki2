@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title>Zadanie 38</title>
+</head>
+<body style="background-color: silver;">
+    <div style="color: green; font-size: 43px;">
+        Eryk Żywicki<br>
+        liczba1=4, liczba2=11, liczba3=7, liczba4=11<br><br>
+        MENU:<br>
+        <div style="color: red;">
+            4 - Teoria o operatorach logicznych<br>
+            27 - Sprawdź czy liczba należy do przedziału (4; 11]<br>
+            68 - Sprawdź czy liczba należy do przedziału (-oo; 7) lub [11; +oo)<br>
+        </div>
+    </div>
+
+    <script language="JavaScript">
+        var opcja_zyw = prompt("Wybierz opcję (4, 27, 68):", "");
+        
+        if (opcja_zyw == 4) {
+            document.write("<font color=blue size=7>Jesteś w opcja 4 --> teoria</font><br>");
+            document.write("<font color=green size=5>&& to logiczne I (AND)</font><br>");
+            document.write("<font color=green size=5>|| to logiczne LUB (OR)</font><br>");
+            document.write("<font color=green size=5>! to zaprzeczenie (NOT)</font><br>");
+        } 
+        else if (opcja_zyw == 27) {
+            var liczba_zyw = parseFloat(prompt("Podaj liczbę dla przedziału (4; 11]:", ""));
+            if (liczba_zyw > 4 && liczba_zyw <= 11) {
+                document.write("<font color=green size=7>Liczba " + liczba_zyw + " należy do przedziału</font><br>");
+            } else {
+                document.write("<font color=red size=7>Liczba " + liczba_zyw + " NIE należy do przedziału</font><br>");
+            }
+        } 
+        else if (opcja_zyw == 68) {
+            var liczba2_zyw = parseFloat(prompt("Podaj liczbę dla przedziału (-oo; 7) lub [11; +oo):", ""));
+            if (liczba2_zyw < 7 || liczba2_zyw >= 11) {
+                document.write("<font color=green size=7>Liczba w przedziale</font><br>");
+            } else {
+                document.write("<font color=red size=7>Liczba poza przedziałem</font><br>");
+            }
+        } 
+        else {
+            document.write("<font color=red size=7>nie ma takiej opcji</font><br>");
+        }
+    </script>
+</body>
+</html>
